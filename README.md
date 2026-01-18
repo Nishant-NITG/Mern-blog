@@ -94,8 +94,7 @@ Create a `.env` file in the project root directory and add the following variabl
   
     MONGODB_URI=mongodb://localhost:27017/<your-database-name>
     JWT_SECRET=<your-jwt-secret>
-    GOOGLE_CLIENT_ID=<your-google-client-id>
-    GOOGLE_CLIENT_SECRET=<your-google-client-secret>
+    VITE_FIREBASE_API_KEY=<your-vite-firebase-api>
 
 4. **Run the application:**
 
