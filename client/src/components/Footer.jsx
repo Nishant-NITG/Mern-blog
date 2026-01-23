@@ -38,14 +38,14 @@ export default function FooterComp() {
                    <Footer.Title title='Follow us' />
                    <Footer.LinkGroup col>
                     <Footer.Link
-                       href='https://github.com/NishantJain2404'
+                       href='https://github.com/NishantSharma2404'
                        target='_blank'
                        rel='noopener noreferrer'
                     >
                         GitHub
                     </Footer.Link>
                     <Footer.Link
-                       href='https://www.linkedin.com/in/Nishantjain2404/'
+                       href='https://www.linkedin.com/in/NishantSharma2404/'
                        target='_blank'
                        rel='noopener noreferrer'
                     >
@@ -73,8 +73,8 @@ export default function FooterComp() {
             <Footer.Icon href='#' icon={BsFacebook}/>
             <Footer.Icon href='#' icon={BsInstagram}/>
             <Footer.Icon href='#' icon={BsTwitter}/>
-            <Footer.Icon href='https://github.com/NishantJain2404' icon={BsGithub}/>
-            <Footer.Icon href='https://www.linkedin.com/in/Nishantjain2404/' icon={BsLinkedin}/>
+            <Footer.Icon href='https://github.com/NishantSharma2404' icon={BsGithub}/>
+            <Footer.Icon href='https://www.linkedin.com/in/NishantSharma2404/' icon={BsLinkedin}/>
           </div>
         </div>
       </div>
